@@ -238,7 +238,7 @@ function shut(){if(!D.open)return;V.pause();const done=()=>{D.close();V.removeAt
  const el=cards.find(c=>c.dataset.id===at.id),f=el&&el.querySelector('.fr').getBoundingClientRect(),vis=f&&f.bottom>80&&f.top<innerHeight-80;if(calm)return done();
  const b=F.getBoundingClientRect(),o={duration:vis?460:260,easing:'cubic-bezier(.4,0,.1,1)',fill:'forwards'},A=[];for(const e of D.querySelectorAll('.bg,.tp,.bt,#vg'))A.push(e.animate([{opacity:getComputedStyle(e).opacity},{opacity:0}],{...o,duration:o.duration*(e.className==='bg'?1:.5)}));
  A.push(vis?F.animate([{transform:'none'},{transform:`translate(${f.left-b.left}px,${f.top-b.top}px) scale(${f.width/b.width})`}],o):F.animate([{opacity:1},{opacity:0}],o));if(vis)from=el;
- A[A.length-1].finished.then(()=>{done();A.forEach(x=>x.cancel())})}
+ Promise.race([A[A.length-1].finished,new Promise(k=>setTimeout(k,o.duration+120))]).then(()=>{done();A.forEach(x=>x.cancel())})}
 function step(d){const n=W.indexOf(at)+d;if(n<0||n>=W.length)return;load(W[n],0);size();history.replaceState(null,'','#'+at.id);go();if(!calm)F.animate([{opacity:0},{opacity:1}],{duration:400})}
 const tog=()=>{V.paused?go():V.pause()};
 $('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);$('cl').onclick=shut;$('pl').onclick=F.onclick=tog;$('mu').onclick=()=>{V.muted=!V.muted;lab()};
