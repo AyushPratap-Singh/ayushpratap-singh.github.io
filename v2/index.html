@@ -65,21 +65,13 @@ section{padding-top:var(--space)}
 .cap b{font-weight:500}.cap span{color:var(--grey)}.cap .k{grid-column:1/-1}
 @media(hover:hover){.work:has(.card:hover) .card:not(:hover) .fr{opacity:.32}.work:has(.card:hover) .card:not(:hover) .cap{opacity:.5}}
 
-.how{border-top:1px solid var(--line)}
-.two{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
-.two>div{padding:40px 48px 48px 0;display:flex;flex-direction:column}.two>div+div{padding:40px 0 48px 48px;border-left:1px solid var(--line)}
-.two .n{margin-top:auto;padding-top:40px}
-.n{max-width:460px}.n p{color:var(--grey);margin-top:4px;text-wrap:pretty}
-.ref{list-style:none;font-variant-numeric:tabular-nums;font-size:15px}
-.ref li{display:grid;grid-template-columns:60px 1fr 48px;align-items:center;height:36px;color:var(--grey)}
-.ref i{height:1px;background:currentColor;width:calc(var(--w)*100%);opacity:.7}.ref span:last-child{text-align:right;color:var(--ink)}
-.dr{display:grid;gap:32px}.dr small{display:block;font-size:14px;color:var(--grey);margin-bottom:6px}
-.dr p{font-size:22px;line-height:30px;letter-spacing:-.015em;text-wrap:pretty}.dr .x{color:#777}
-.ed{padding:40px 0 48px;border-bottom:1px solid var(--line)}.ed .n{margin-top:32px;max-width:600px}
+.shn{margin-top:16px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:72px}
+.steps>div{border-top:1px solid var(--line);padding-top:20px}.steps p{color:var(--grey);margin-top:6px;max-width:340px;text-wrap:pretty}
 .sheet{position:relative;display:block;width:100%;aspect-ratio:16/9;cursor:pointer}.sheet img{width:100%;height:100%}
 .sheet i{position:absolute;width:16.6667%;height:16.6667%;box-shadow:inset 0 0 0 1px #fff,0 0 0 2000px rgba(0,0,0,.55);opacity:0;transition:opacity .3s;pointer-events:none}.sheet{overflow:hidden}
 @media(hover:hover){.sheet:hover i{opacity:1}}
-.res{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);padding:40px 0 0}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);padding:96px 0 0}
 .res .big{font-size:clamp(48px,8vw,112px);line-height:1;letter-spacing:-.045em;margin-left:-.04em}
 .res p{color:var(--grey);margin-top:10px}
 
@@ -113,16 +105,15 @@ dialog::backdrop{background:none}
 #sc::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border-radius:50%;background:#fff;margin-top:-4px}#sc::-moz-range-thumb{width:10px;height:10px;border:0;border-radius:50%;background:#fff}
 .inf{display:grid;grid-template-columns:5fr 7fr;gap:var(--gap);margin-top:14px}.inf h2{font-size:24px;line-height:30px;letter-spacing:-.02em}.inf p{text-wrap:pretty;font-size:15px;line-height:22px;color:var(--grey);max-width:620px}
 
-@media(max-width:1000px){:root{--space:150px}.two>div{padding-right:32px}.two>div+div{padding-left:32px}.ab{gap:48px}dl div{grid-template-columns:110px 1fr}}
+@media(max-width:1000px){:root{--space:150px}.ab{gap:48px}dl div{grid-template-columns:110px 1fr}}
 @media(max-width:760px){.d{display:none}
 :root{--pad:20px;--space:120px;--gap:16px}html{scroll-padding-top:76px}
 header .w{height:56px;gap:20px}header nav{gap:20px}header nav a:last-child{display:none}
 .hero{padding-top:56px}.hero p{font-size:17px;line-height:25px;margin-top:16px}.screen{margin-top:48px;width:100%}#reel{aspect-ratio:3/2;background-image:url(reel_m.webp)}.now{padding-inline:20px}
 .hd{display:block;margin-bottom:32px}.hd p{margin-top:12px}
 .row{display:block}.row .card+.card,.row+.row{margin-top:40px}
-.two{grid-template-columns:1fr}.two>div,.two>div+div{padding:32px 0;border-left:0}.two>div+div{border-top:1px solid var(--line)}.two .n{padding-top:28px}
-.ed{padding:32px 0}.ed .n{margin-top:24px}.sheet{width:100vw;margin-left:-20px}
-.res{grid-template-columns:1fr 1fr;row-gap:32px;padding-top:32px}.res div:first-child{grid-column:1/-1}.res div:first-child .big{font-size:104px}.res .big{font-size:52px}
+.sheet{width:100vw;margin-left:-20px}.steps{grid-template-columns:1fr;gap:28px;margin-top:40px}.steps p{max-width:none}
+.res{grid-template-columns:1fr 1fr;row-gap:32px;padding-top:64px}.res div:first-child{grid-column:1/-1}.res div:first-child .big{font-size:104px}.res .big{font-size:52px}
 .cr{font-size:15px;line-height:21px}.cr li{gap:16px;padding:7px 0}.crh{margin-bottom:32px}
 .ab{display:block}.ab img{margin-bottom:32px}dl{margin-top:36px}dl div{grid-template-columns:104px 1fr;gap:12px}
 footer .w{flex-wrap:wrap;gap:12px 24px}footer span{width:100%}
@@ -145,13 +136,12 @@ footer .w{flex-wrap:wrap;gap:12px 24px}footer span{width:100%}
 
 <section id="work"><div class="w"><div class="hd"><h2>Work</h2><p>Eleven videos. Press one to watch it with sound.</p></div><div class="work" id="grid"></div></div></section>
 
-<section id="clothify-story"><div class="w"><div class="hd"><h2>How Clothify got made</h2><p>I came up with it, wrote it and edited it, all between 16 November and 1 December.</p></div>
-<div class="how">
-<div class="two"><div><ol class="ref" id="ref" aria-label="The 10 videos, by length and views on X"></ol><div class="n"><h3>The idea</h3><p>Before writing anything, I pulled 10 short videos from X and noted how long each one was and how many people watched. The two most watched ran 32 and 26 seconds.</p></div></div>
-<div><div class="dr"><div><small>First draft opened with</small><p class="x">“Starting a clothing brand takes designers, factories, minimum orders, a website… and thousands of dollars.”</p></div><div><small>Second draft</small><p class="x">“You’ve got the idea. A hoodie. A line on the chest. A name.”</p></div><div><small>What went out</small><p>“For a hundred years, building a clothing brand meant doing it all by hand.”</p></div></div><div class="n"><h3>The script</h3><p>Two drafts on 17 November. “Until now” was in the first one and made it all the way to the video.</p></div></div></div>
-<div class="ed"><button class="sheet" id="sheet" aria-label="Watch Clothify"><img src="sheet.webp" width="1536" height="864" loading="lazy" alt="36 frames of the Clothify video in order. The first third is dark and almost black and white, then the color comes in."><i></i></button><div class="n"><h3>The edit</h3><p>The old way is dark and almost black and white, with the words typed out. After “Until now” the color comes in and a brand builds itself on screen. Press any frame to start from there.</p></div></div>
+<section id="clothify-story"><div class="w"><div class="hd"><h2>How I made the Clothify video</h2><p>Clothify is an app that builds clothing brands with AI. This is its launch video, and I did the idea, the script and the edit.</p></div>
+<button class="sheet" id="sheet" aria-label="Watch Clothify"><img src="sheet.webp" width="1536" height="864" loading="lazy" alt="36 frames of the Clothify video in order. The first third is dark and almost black and white, then the color comes in."><i></i></button>
+<p class="g shn">The whole video in 36 frames. Press any one to play from there.</p>
+<div class="steps"><div><h3>The idea</h3><p>Before writing anything, I studied 10 short videos on X. The two with the most views were both around 30 seconds, and this one runs 33.</p></div><div><h3>The script</h3><p>I wrote two drafts in one day. It opens on how slow it was to build a clothing brand by hand, says “Until now”, and then shows the new way.</p></div><div><h3>The edit</h3><p>The old way is dark and almost black and white. After “Until now” the color comes in and a brand builds itself on screen.</p></div></div>
 <div class="res"><div><p class="big" style="color:var(--ink);margin-top:0">216K</p><p>views on X</p></div><div><p class="big" style="color:var(--ink);margin-top:0">962</p><p>bookmarks</p></div><div><p class="big" style="color:var(--ink);margin-top:0">946</p><p>likes</p></div></div>
-</div></div></section>
+</div></section>
 
 <section id="people"><div class="w"><h2 class="crh">People I’ve worked with</h2><ul class="cr">
 <li><span>Founder of Clothify and 10x</span><a class="tx" href="#clothify">Evan Yadegari</a></li>
@@ -167,7 +157,7 @@ footer .w{flex-wrap:wrap;gap:12px 24px}footer span{width:100%}
 <p class="lead">I’m a content producer for founders and startups. Editing is where I started. Now I take it the whole way: finding the idea, writing it, making it, and seeing if people cared.</p>
 <dl><div><dt>I edit in</dt><dd>Mainly DaVinci Resolve, also Premiere Pro and After Effects</dd></div>
 <div><dt>I use AI for</dt><dd>Faster turnarounds. I direct it to handle most of the low‑leverage work, without dropping the quality</dd></div>
-<div><dt>I make</dt><dd><span>Launch videos, 30 to 90 seconds</span><span>Founder stories and reels for X and Instagram</span><span>Podcast intros and vertical clips</span><span>Documentary edits and talking head ads</span></dd></div>
+<div><dt>I make</dt><dd><span>Launch videos, 30 to 90 seconds</span><span>Founder stories and reels for X and Instagram</span><span>Podcast intros</span></dd></div>
 <div><dt>My own videos</dt><dd>Me talking to a camera about building this, <a class="ln" href="https://www.instagram.com/ayushprataptalks/">@ayushprataptalks</a></dd></div></dl></div></div></section>
 
 <section id="contact" class="end"><div class="w"><h2>What’s the idea?</h2><p>A project, a role on your team, or half a thought. Rough notes are fine.</p><a class="btn bk" href="https://cal.com/ayush-pratap-singh-xrpdgy/intro-call">Book a call</a><div class="ml"><a class="ln" href="mailto:ayushpratap.work@gmail.com">ayushpratap.work@gmail.com</a><button class="tx g" id="cp" aria-live="polite">Copy email</button></div></div></section>
@@ -197,7 +187,6 @@ const by=id=>W.find(o=>o.id===id),mmss=s=>{s=Math.max(0,Math.floor(s||0));return
 
 /* the work */
 $('grid').innerHTML=[[0],[1,2],[3,4],[5,6,7],[8,9,10]].map(q=>`<div class="row">${q.map(n=>{const o=W[n];return `<a class="card" href="#${o.id}" data-id="${o.id}" style="--r:${o.r.toFixed(4)}"><span class="fr"><img src="${o.id}.webp" alt="" ${n>2?'loading="lazy"':''} decoding="async"></span><span class="cap"><b>${o.t}</b><span>${mmss(o.d)}</span><span class="k">${o.k}${o.who&&o.who!=='EcoGPT'?' for '+o.who:''}${n?'':', 216K views on X'}</span></span></a>`}).join('')}</div>`).join('');
-$('ref').innerHTML=[[32,347],[26,177],[68,128],[30,124],[29,103],[40,94],[11,59],[23,58],[52,36],[30,26]].map(([s,v])=>`<li><span>${s} sec</span><i style="--w:${(v/347).toFixed(3)}"></i><span>${v}K</span></li>`).join('');
 
 /* quiet previews: on hover with a mouse, or the one in the middle of the screen on a phone */
 let pre=null;
